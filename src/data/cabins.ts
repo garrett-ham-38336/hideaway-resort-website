@@ -23,7 +23,7 @@ export const cabins: Cabin[] = [
     sleeps: 8,
     config: "3BR / 2BA",
     tagline: "Lakefront cabin with private dock access and panoramic Table Rock Lake views",
-    petFriendly: false,
+    petFriendly: true,
     featured: true,
   },
   {
@@ -36,7 +36,7 @@ export const cabins: Cabin[] = [
     sleeps: 12,
     config: "4BR / 2BA",
     tagline: "Our largest property — ideal for family reunions, retreats, and group getaways",
-    petFriendly: false,
+    petFriendly: true,
     featured: true,
   },
   {
@@ -49,7 +49,7 @@ export const cabins: Cabin[] = [
     sleeps: 4,
     config: "1BR / 1BA",
     tagline: "Intimate lakeside escape perfect for couples or a quiet retreat",
-    petFriendly: false,
+    petFriendly: true,
     featured: false,
   },
   {
@@ -62,7 +62,7 @@ export const cabins: Cabin[] = [
     sleeps: 6,
     config: "2BR / 1BA",
     tagline: "Named for the catches that happen steps from the front door",
-    petFriendly: false,
+    petFriendly: true,
     featured: false,
   },
   {
@@ -75,7 +75,7 @@ export const cabins: Cabin[] = [
     sleeps: 4,
     config: "1BR / 1BA",
     tagline: "Cozy cabin nestled among the cedars with lake breezes",
-    petFriendly: false,
+    petFriendly: true,
     featured: false,
   },
   {
@@ -88,7 +88,7 @@ export const cabins: Cabin[] = [
     sleeps: 6,
     config: "2BR / 1BA",
     tagline: "Surrounded by flowering dogwoods with easy dock access",
-    petFriendly: false,
+    petFriendly: true,
     featured: false,
   },
   {
@@ -101,7 +101,7 @@ export const cabins: Cabin[] = [
     sleeps: 8,
     config: "2BR / 1BA",
     tagline: "Elevated views of the lake and bluffs from your private deck",
-    petFriendly: false,
+    petFriendly: true,
     featured: true,
   },
   {
@@ -114,7 +114,7 @@ export const cabins: Cabin[] = [
     sleeps: 8,
     config: "3BR / 2BA",
     tagline: "Spacious lakefront cabin with pool and dock access on Table Rock Lake",
-    petFriendly: false,
+    petFriendly: true,
     featured: false,
   },
   {
@@ -127,7 +127,7 @@ export const cabins: Cabin[] = [
     sleeps: 8,
     config: "2BR / 1BA",
     tagline: "Part of the duplex pair with stunning skyline views",
-    petFriendly: false,
+    petFriendly: true,
     featured: false,
   },
   {
@@ -140,7 +140,7 @@ export const cabins: Cabin[] = [
     sleeps: 8,
     config: "2BR / 1BA",
     tagline: "Where the trail meets the lake — your adventure basecamp",
-    petFriendly: false,
+    petFriendly: true,
     featured: false,
   },
   {
@@ -153,7 +153,7 @@ export const cabins: Cabin[] = [
     sleeps: 6,
     config: "2BR / 1BA",
     tagline: "A stone's throw from the water tucked against the bluffs",
-    petFriendly: false,
+    petFriendly: true,
     featured: false,
   },
   {
@@ -166,7 +166,7 @@ export const cabins: Cabin[] = [
     sleeps: 4,
     config: "1BR / 1BA",
     tagline: "The perfect romantic getaway on Table Rock Lake",
-    petFriendly: false,
+    petFriendly: true,
     featured: false,
   },
   {
